@@ -15,3 +15,7 @@ st-charts:
   dep_name: cluster-autoscaler
   version: 9.60.1
   repository: https://kubernetes.github.io/autoscaler
+- name: cluster-autoscaler
+  dep_name: cluster-autoscaler
+  version: 9.61.0
+  repository: https://kubernetes.github.io/autoscaler
