@@ -1,0 +1,6 @@
+dependencies:
+- name: cni
+  repository: https://istio-release.storage.googleapis.com/charts
+  version: 1.30.9
+digest: sha256:ffb0e8c71dd2c49f3558d0851c11b7a56832ac878a7f1627eed44f9fc468532b
+generated: "2026-12-04T08:20:23.689070889Z"
