@@ -1,0 +1,6 @@
+dependencies:
+- name: dapr
+  repository: https://dapr.github.io/helm-charts/
+  version: 1.19.3
+digest: sha256:2dc8efe036eaf17bf7b3239c8e2ffac353520eeca370dc161fd3695f5a0ed7d6
+generated: "2026-12-04T08:20:34.410602284Z"
