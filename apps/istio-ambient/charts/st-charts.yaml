@@ -33,9 +33,9 @@ st-charts:
   repository: https://istio-release.storage.googleapis.com/charts
 - name: istio-ztunnel
   dep_name: ztunnel
-  version: 1.30.8
+  version: 1.30.9
   repository: https://istio-release.storage.googleapis.com/charts
 - name: istio-cni
   dep_name: cni
-  version: 1.30.8
+  version: 1.30.9
   repository: https://istio-release.storage.googleapis.com/charts
