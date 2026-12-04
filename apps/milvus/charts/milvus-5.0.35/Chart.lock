@@ -1,0 +1,6 @@
+dependencies:
+- name: milvus
+  repository: https://zilliztech.github.io/milvus-helm/
+  version: 5.0.35
+digest: sha256:d74eb9ffbbecf4da2dc9961623138c8a45b6ec89d5e3c5955fe9908b9eff22b0
+generated: "2026-12-04T08:22:28.302031629Z"
