@@ -1,0 +1,6 @@
+dependencies:
+- name: jenkins
+  repository: https://charts.jenkins.io
+  version: 5.14.8
+digest: sha256:6c2070a5008480d2de4747fda36a1421e2d0a1674270fac19756e655d3246823
+generated: "2026-12-04T08:20:20.889224672Z"
