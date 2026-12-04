@@ -1,0 +1,6 @@
+dependencies:
+- name: kubernetes-ingress
+  repository: https://haproxytech.github.io/helm-charts
+  version: 1.58.1
+digest: sha256:50a98cd03003cd333d40fbfa42b09795f3b377a1235c3df8dbf0790977d8df0f
+generated: "2026-12-04T08:20:44.459902955Z"
