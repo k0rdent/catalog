@@ -1,0 +1,6 @@
+dependencies:
+- name: agentgateway-crds
+  repository: oci://cr.agentgateway.dev/charts
+  version: v1.8.1
+digest: sha256:bb67f7e555f549a0d8d8d0d5a63c5efd9727df0d14911254090111ff7fb299e6
+generated: "2026-12-04T08:20:03.669825819Z"
