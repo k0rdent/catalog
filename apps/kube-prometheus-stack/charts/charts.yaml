@@ -60,3 +60,5 @@ charts:
     appVersion: v0.95.2
   - version: 94.1.0
     appVersion: v0.95.2
+  - version: 94.4.2
+    appVersion: v0.95.2
