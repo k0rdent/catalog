@@ -73,5 +73,5 @@ st-charts:
   repository: https://helm.datadoghq.com
 - name: datadog
   dep_name: datadog
-  version: 3.279.0
+  version: 3.279.1
   repository: https://helm.datadoghq.com
