@@ -16,3 +16,5 @@ charts:
     appVersion: 0.162.0
   - version: 0.129.2
     appVersion: 0.162.0
+  - version: 0.130.0
+    appVersion: 0.164.0
