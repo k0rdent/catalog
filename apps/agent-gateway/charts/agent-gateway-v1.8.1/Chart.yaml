@@ -2,8 +2,8 @@ apiVersion: v2
 name: agent-gateway
 description: A Helm chart that references the official "agent-gateway" Helm chart.
 type: application
-version: v1.8.0
+version: v1.8.1
 dependencies:
   - name: agentgateway
-    version: v1.8.0
+    version: v1.8.1
     repository: oci://cr.agentgateway.dev/charts

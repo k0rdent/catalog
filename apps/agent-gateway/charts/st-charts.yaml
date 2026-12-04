@@ -25,9 +25,9 @@ st-charts:
   repository: oci://cr.agentgateway.dev/charts
 - name: agent-gateway
   dep_name: agentgateway
-  version: v1.8.0
+  version: v1.8.1
   repository: oci://cr.agentgateway.dev/charts
 - name: agent-gateway-crds
   dep_name: agentgateway-crds
-  version: v1.8.0
+  version: v1.8.1
   repository: oci://cr.agentgateway.dev/charts
