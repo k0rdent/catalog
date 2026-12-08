@@ -10,3 +10,5 @@ charts:
     appVersion: v2.34.1
   - version: 2.35.0
     appVersion: v2.35.0
+  - version: 2.36.0
+    appVersion: v2.36.0
