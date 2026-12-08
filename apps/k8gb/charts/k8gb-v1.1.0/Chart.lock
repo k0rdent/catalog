@@ -1,0 +1,6 @@
+dependencies:
+- name: k8gb
+  repository: https://www.k8gb.io
+  version: v1.1.0
+digest: sha256:8937b8e7a5ea87dfa33ec4de477b175997f829a0d3f9ca04c9a05c3e0519d992
+generated: "2026-12-08T03:04:58.170772608Z"
