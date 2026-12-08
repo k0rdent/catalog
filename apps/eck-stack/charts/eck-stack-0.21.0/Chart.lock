@@ -1,0 +1,6 @@
+dependencies:
+- name: eck-stack
+  repository: https://helm.elastic.co
+  version: 0.21.0
+digest: sha256:d272c95ed86d967147e879559880dd6b69a54b6a1c610034ab2a1b18bfd14571
+generated: "2026-12-08T03:04:13.447846343Z"
