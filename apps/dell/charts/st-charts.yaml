@@ -11,3 +11,7 @@ st-charts:
   dep_name: container-storage-modules
   version: 1.11.3
   repository: https://dell.github.io/helm-charts
+- name: dell-container-storage-modules
+  dep_name: container-storage-modules
+  version: 1.12.0
+  repository: https://dell.github.io/helm-charts
