@@ -2,5 +2,5 @@ charts:
   harbor:
   - version: 1.18.3
     appVersion: 2.14.3
-  - version: 1.19.4
-    appVersion: 2.15.4
+  - version: 1.19.5
+    appVersion: 2.15.5
