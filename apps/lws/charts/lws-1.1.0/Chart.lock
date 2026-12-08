@@ -1,0 +1,6 @@
+dependencies:
+- name: lws
+  repository: oci://registry.k8s.io/lws/charts
+  version: 1.1.0
+digest: sha256:fce367ea873983b95d15d27c9e4463ffa79a5312a027fc9d01a0a37eeb785e8a
+generated: "2026-12-08T03:05:06.584563643Z"
