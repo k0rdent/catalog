@@ -1,0 +1,6 @@
+dependencies:
+- name: helm-soperator
+  repository: oci://cr.eu-north1.nebius.cloud/soperator
+  version: 5.0.0
+digest: sha256:b23c5edf39005a548121fb1a156b6ccdcae2d5fc08e61745c748f550b416cf3f
+generated: "2026-12-08T03:10:31.863609819Z"
