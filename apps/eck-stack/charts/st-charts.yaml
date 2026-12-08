@@ -11,3 +11,7 @@ st-charts:
   dep_name: eck-stack
   version: 0.20.0
   repository: https://helm.elastic.co
+- name: eck-stack
+  dep_name: eck-stack
+  version: 0.21.0
+  repository: https://helm.elastic.co
