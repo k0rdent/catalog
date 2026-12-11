@@ -1,0 +1,6 @@
+dependencies:
+- name: jupyterhub
+  repository: https://jupyterhub.github.io/helm-chart/
+  version: 4.5.0
+digest: sha256:789acd3212325b9ca6fe84b108d7e70cfbd6fa747bf749da0f47fc3901cc0c52
+generated: "2026-12-11T06:42:53.162417619Z"
