@@ -2,8 +2,8 @@ apiVersion: v2
 name: kubeflow-spark-operator
 description: A Helm chart that references the official "kubeflow-spark-operator" Helm chart.
 type: application
-version: 2.6.0
+version: 2.6.1
 dependencies:
   - name: spark-operator
-    version: 2.6.0
+    version: 2.6.1
     repository: https://kubeflow.github.io/spark-operator
