@@ -1,0 +1,6 @@
+dependencies:
+- name: flux-operator
+  repository: oci://ghcr.io/controlplaneio-fluxcd/charts
+  version: 0.65.0
+digest: sha256:5b8fc3b082ebe770869ddf27a41f102407b32fd33eae81e728a6e52373148a71
+generated: "2026-12-11T06:44:37.055791709Z"
