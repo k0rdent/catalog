@@ -22,6 +22,9 @@ k0rdent-istio:
       enabled: false
     cert-manager-istio-csr:
       app:
+        tls:
+          # no root bundle without operator, use issuer root discovery
+          rootCAFile: ""
         certmanager:
           issuer:
             name: k0rdent-istio-istio-system-test-ca
