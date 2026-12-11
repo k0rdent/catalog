@@ -1,0 +1,6 @@
+dependencies:
+- name: k0rdent-istio
+  repository: oci://ghcr.io/k0rdent/istio/charts
+  version: 0.6.2
+digest: sha256:bb21e1736bbdfdc4713a90e7eeee392d71a0c32ed9e0d75e9311c78148974806
+generated: "2026-12-11T06:41:29.569807018Z"
