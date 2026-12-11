@@ -13,7 +13,7 @@ on:
         required: false
         default: 'apps'
   schedule:
-    - cron: '20 13 * * 1,4'   # 13:20 UTC; Mon, Thu
+    - cron: '11 1 * * 1,4'   # 01:11 UTC; Mon, Thu
 
 jobs:
   select-apps:
