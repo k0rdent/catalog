@@ -1,6 +1,7 @@
 """Pick merge requests in a curses list, then run one bulk action on the selection.
 
     export GH_TOKEN="<my classic GitHub token with rights (e.g. public_repo)"
+    # or store it in ~/.config/prs-tui-token, read when GH_TOKEN is unset
     python3 ./scripts/prs_tui.py --repo k0rdent/catalog --match ': automated update$'
 
 Keys: arrows / j k move, space toggles, a all, n none, i invert, / filter,
@@ -393,7 +394,13 @@ def main():
 
     token = os.environ.get("GH_TOKEN", "")
     if not token:
-        sys.exit("GH_TOKEN is not set")
+        try:
+            with open(os.path.expanduser("~/.config/prs-tui-token")) as f:
+                token = f.read().strip()
+        except OSError:
+            pass
+    if not token:
+        sys.exit("GH_TOKEN is not set and ~/.config/prs-tui-token is missing or empty")
     if not args.repo:
         sys.exit("Cannot determine the repository, pass --repo owner/name")
 
