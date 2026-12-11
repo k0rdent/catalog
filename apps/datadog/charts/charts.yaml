@@ -40,3 +40,5 @@ charts:
     appVersion: '7'
   - version: 3.280.0
     appVersion: '7'
+  - version: 3.283.0
+    appVersion: '7'
