@@ -1,4 +1,4 @@
 charts:
   milvus:
-  - version: 5.0.35
+  - version: 5.0.37
     appVersion: 3.0.7
