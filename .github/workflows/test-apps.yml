@@ -12,7 +12,7 @@ on:
         required: false
         default: '1.13.0'
   schedule:
-    - cron: '32 4 * * 1-5'   # 04:32, Mon-Fri UTC
+    - cron: '32 2 * * *'   # 02:32, daily UTC
   push:
     branches:
       - '**'
