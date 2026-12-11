@@ -1,0 +1,6 @@
+dependencies:
+- name: datadog
+  repository: https://helm.datadoghq.com
+  version: 3.283.0
+digest: sha256:1f71ec3b041fc0c6652836bb3e6abd0f377f0a779914cbe2374461b92148c4ab
+generated: "2026-12-11T06:43:41.849717294Z"
