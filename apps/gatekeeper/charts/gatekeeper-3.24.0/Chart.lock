@@ -1,0 +1,6 @@
+dependencies:
+- name: gatekeeper
+  repository: https://open-policy-agent.github.io/gatekeeper/charts/
+  version: 3.24.0
+digest: sha256:8e18b727e234737a6ba462f9ddde3f4b70d065cff9085a2ea43562067b9b0231
+generated: "2026-12-11T06:41:11.534853783Z"

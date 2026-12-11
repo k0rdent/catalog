@@ -6,3 +6,5 @@ charts:
     appVersion: v3.21.1
   - version: 3.23.1
     appVersion: v3.23.1
+  - version: 3.24.0
+    appVersion: v3.24.0
