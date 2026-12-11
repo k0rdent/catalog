@@ -1,0 +1,6 @@
+dependencies:
+- name: nginx-ingress
+  repository: oci://ghcr.io/nginx/charts
+  version: 2.9.2
+digest: sha256:29c71d9250c49765ed1717e5a64819d9f525114602c062f8100b3f89bc982849
+generated: "2026-12-11T06:43:20.062451151Z"
