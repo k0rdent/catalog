@@ -75,3 +75,7 @@ st-charts:
   dep_name: prometheus
   version: 31.0.2
   repository: https://prometheus-community.github.io/helm-charts
+- name: prometheus
+  dep_name: prometheus
+  version: 31.1.0
+  repository: https://prometheus-community.github.io/helm-charts
