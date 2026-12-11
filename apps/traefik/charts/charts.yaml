@@ -30,3 +30,5 @@ charts:
     appVersion: v3.8.0
   - version: 43.1.0
     appVersion: v3.8.0
+  - version: 43.2.0
+    appVersion: v3.8.1
