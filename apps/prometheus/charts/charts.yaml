@@ -38,3 +38,5 @@ charts:
     appVersion: v3.16.0
   - version: 31.0.2
     appVersion: v3.16.0
+  - version: 31.1.0
+    appVersion: v3.16.0
