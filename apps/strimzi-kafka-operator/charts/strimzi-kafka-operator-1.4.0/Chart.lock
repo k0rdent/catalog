@@ -1,0 +1,6 @@
+dependencies:
+- name: strimzi-kafka-operator
+  repository: oci://quay.io/strimzi-helm
+  version: 1.4.0
+digest: sha256:5f8f08ade914c2f198f33d50a37d2d35e944696b5ea06f2263369738c0b88009
+generated: "2026-12-14T15:39:01.404349015Z"
