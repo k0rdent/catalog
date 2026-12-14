@@ -1,0 +1,6 @@
+dependencies:
+- name: network-operator
+  repository: https://helm.ngc.nvidia.com/nvidia
+  version: 26.10.1
+digest: sha256:43e6b75d7030bde65b97d19590b2956ac06b8bfd36c8d89cee396e9f4a23a5d7
+generated: "2026-12-14T15:35:42.312898498Z"
