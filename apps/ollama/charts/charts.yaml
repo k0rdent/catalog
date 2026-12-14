@@ -42,3 +42,5 @@ charts:
     appVersion: 0.40.14
   - version: 1.96.0
     appVersion: 0.40.17
+  - version: 1.97.0
+    appVersion: 0.40.22
