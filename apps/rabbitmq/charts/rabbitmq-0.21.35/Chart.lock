@@ -1,0 +1,6 @@
+dependencies:
+- name: rabbitmq
+  repository: oci://registry-1.docker.io/cloudpirates
+  version: 0.21.35
+digest: sha256:8ae1f79193e6eeaf8ff5de8cceb8eab484d4d3e852bc967514b6aa5519601748
+generated: "2026-12-14T15:36:15.632465078Z"
