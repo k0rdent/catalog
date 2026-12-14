@@ -1,0 +1,6 @@
+dependencies:
+- name: redis
+  repository: oci://registry-1.docker.io/cloudpirates
+  version: 0.42.6
+digest: sha256:8553dadbd95faec3617f3160e022df5500b0d85a4829ec4442fce3ffa7218b1d
+generated: "2026-12-14T15:36:23.873321349Z"
