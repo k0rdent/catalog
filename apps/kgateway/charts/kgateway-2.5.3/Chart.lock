@@ -1,0 +1,6 @@
+dependencies:
+- name: kgateway
+  repository: oci://cr.kgateway.dev/kgateway-dev/charts
+  version: 2.5.3
+digest: sha256:78748aa1fb985744566c6d1bd5c4bd99d74fe8213f737da485c33f2bca232618
+generated: "2026-12-18T12:51:35.639925129Z"
