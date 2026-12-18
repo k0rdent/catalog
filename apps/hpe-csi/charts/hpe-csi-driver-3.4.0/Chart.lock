@@ -1,0 +1,6 @@
+dependencies:
+- name: hpe-csi-driver
+  repository: https://hpe-storage.github.io/co-deployments/
+  version: 3.4.0
+digest: sha256:b16f14b5098fa29acc179cf6b908e1277ba1f4702885cc801aabd9afc863d3f6
+generated: "2026-12-18T12:53:13.255523591Z"
