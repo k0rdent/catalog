@@ -87,3 +87,7 @@ st-charts:
   dep_name: ollama
   version: 1.97.0
   repository: https://helm.otwld.com/
+- name: ollama
+  dep_name: ollama
+  version: 1.98.0
+  repository: https://helm.otwld.com/
