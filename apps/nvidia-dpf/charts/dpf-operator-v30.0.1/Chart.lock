@@ -1,0 +1,6 @@
+dependencies:
+- name: dpf-operator
+  repository: https://helm.ngc.nvidia.com/nvidia/doca
+  version: v30.0.1
+digest: sha256:1b4aad571b52081faf882e8af8bf0241d4fcc88ac202c18e1f807c113d5601ef
+generated: "2026-12-18T12:57:29.427847721Z"
