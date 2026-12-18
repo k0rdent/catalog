@@ -2,3 +2,5 @@ charts:
   msr:
   - version: 4.13.9
     appVersion: v4.13.9
+  - version: 4.16.0
+    appVersion: v4.16.0

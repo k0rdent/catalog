@@ -1,0 +1,6 @@
+dependencies:
+- name: msr
+  repository: oci://registry.mirantis.com/harbor/helm
+  version: 4.16.0
+digest: sha256:bcb3136bd3cbb8ec9efbe7f16e03dd15510083ecd5ce5591ad3be98c19c130a3
+generated: "2026-12-18T12:51:21.690253069Z"
