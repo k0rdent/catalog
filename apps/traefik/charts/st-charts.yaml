@@ -65,5 +65,5 @@ st-charts:
   repository: https://traefik.github.io/charts
 - name: traefik
   dep_name: traefik
-  version: 43.3.0
+  version: 43.3.1
   repository: https://traefik.github.io/charts
