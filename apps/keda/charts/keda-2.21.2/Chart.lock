@@ -1,0 +1,6 @@
+dependencies:
+- name: keda
+  repository: https://kedacore.github.io/charts
+  version: 2.21.2
+digest: sha256:748a3a9fac5c8640140c27b477eb99f7c6579342236fa089a9eec51811c1c462
+generated: "2026-12-18T12:53:22.82134668Z"
