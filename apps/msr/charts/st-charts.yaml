@@ -3,3 +3,7 @@ st-charts:
   dep_name: msr
   version: 4.13.9
   repository: oci://registry.mirantis.com/harbor/helm
+- name: msr
+  dep_name: msr
+  version: 4.16.0
+  repository: oci://registry.mirantis.com/harbor/helm
