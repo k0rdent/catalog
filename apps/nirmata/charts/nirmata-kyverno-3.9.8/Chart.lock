@@ -1,6 +1,0 @@
-dependencies:
-- name: kyverno
-  repository: https://nirmata.github.io/kyverno-charts/
-  version: 3.9.8
-digest: sha256:11709a7d2ef35e5cb5e3f6bfddd9e8a7286679e86e57813216fabf5289f7c975
-generated: "2026-12-18T12:59:51.07882699Z"
