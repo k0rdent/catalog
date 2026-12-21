@@ -1,0 +1,6 @@
+dependencies:
+- name: knative-operator
+  repository: https://knative.github.io/operator
+  version: v1.24.2
+digest: sha256:14a86665945cbac0ed8b226657bc6b07763fe36af1eecf69053ee807daa8b51c
+generated: "2026-12-21T07:11:45.143401413Z"
