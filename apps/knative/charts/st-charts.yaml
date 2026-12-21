@@ -17,5 +17,5 @@ st-charts:
   repository: https://knative.github.io/operator
 - name: knative-operator
   dep_name: knative-operator
-  version: 1.24.0
+  version: 1.24.2
   repository: https://knative.github.io/operator
