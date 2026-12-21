@@ -1,0 +1,6 @@
+dependencies:
+- name: opencost
+  repository: https://opencost.github.io/opencost-helm-chart
+  version: 2.5.37
+digest: sha256:a56d83574212854ae21fa231124dde653d47b4c229bf1702eb0c7d035e3e9aff
+generated: "2026-12-21T07:13:21.393445868Z"
