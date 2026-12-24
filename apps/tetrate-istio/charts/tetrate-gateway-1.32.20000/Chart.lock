@@ -1,0 +1,6 @@
+dependencies:
+- name: gateway
+  repository: https://tis.tetrate.io/charts
+  version: 1.32.20000
+digest: sha256:8de21efa8a3fd216e33c6ae3d9757b8ef158122ee8aeab1a6c9731438ef1ff67
+generated: "2026-12-24T07:24:28.229593001Z"
