@@ -1,0 +1,6 @@
+dependencies:
+- name: victoria-metrics-single
+  repository: https://victoriametrics.github.io/helm-charts/
+  version: 0.54.0
+digest: sha256:767fd4aef9fc83c274cf5b6fbfcd34f36de6a1415ac2993f944092099b2ac14b
+generated: "2026-12-24T07:24:26.192371441Z"
