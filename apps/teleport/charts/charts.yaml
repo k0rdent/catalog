@@ -8,3 +8,5 @@ charts:
     appVersion: 18.11.12
   - version: 19.0.3
     appVersion: 19.0.3
+  - version: 19.1.0
+    appVersion: 19.1.0
