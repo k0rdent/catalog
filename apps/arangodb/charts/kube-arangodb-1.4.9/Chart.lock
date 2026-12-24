@@ -1,0 +1,6 @@
+dependencies:
+- name: kube-arangodb
+  repository: https://arangodb.github.io/kube-arangodb
+  version: 1.4.9
+digest: sha256:d8ec41437677b11a20c164b9b58dc3695d60f4fff961ac48c479c1cd9622e6cd
+generated: "2026-12-24T07:22:12.040678254Z"
