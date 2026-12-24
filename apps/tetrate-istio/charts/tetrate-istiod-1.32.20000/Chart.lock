@@ -1,0 +1,6 @@
+dependencies:
+- name: istiod
+  repository: https://tis.tetrate.io/charts
+  version: 1.32.20000
+digest: sha256:c81c85f657d8779de6892b8e65771ce39fa05c7eccdb67d627bfde09fdb2ceea
+generated: "2026-12-24T07:24:26.910994467Z"

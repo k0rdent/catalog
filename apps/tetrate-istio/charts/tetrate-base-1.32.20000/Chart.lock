@@ -1,0 +1,6 @@
+dependencies:
+- name: base
+  repository: https://tis.tetrate.io/charts
+  version: 1.32.20000
+digest: sha256:3745e6ed8c4837f71253f17b41918cd7cc97e0050331a8eb2397501cddba3081
+generated: "2026-12-24T07:24:25.64861818Z"
