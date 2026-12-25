@@ -1,0 +1,45 @@
+apiVersion: k0rdent.mirantis.com/v1beta1
+kind: ClusterDeployment
+metadata:
+  name: azure-cost-aware-medium
+  namespace: kcm-system
+  labels:
+    type: azure
+    group: cost-aware
+    tier: medium
+spec:
+  template: {{ azure_standalone_cp }}
+  credential: azure-credential
+  config:
+    controlPlane:
+      instanceType: Standard_D4s_v3
+    controlPlaneNumber: 3
+    publicIP: false
+    region: East US
+    worker:
+      instanceType: Standard_D8s_v3
+      rootVolumeSize: 200
+    workersNumber: 3
+  addons:
+    - name: opencost
+      version: 2.3.2
+      values:
+        enabled: true
+        clusterID: azure-cost-aware-medium
+    - name: keda-cost-scaler
+      version: 1.0.0
+      values:
+        enabled: true
+        queryEndpoint: http://opencost.opencost:9090
+        query: sum(opencost_cluster_cpu_cost) by (namespace)
+        costThreshold: 100.0
+        activationCost: 10.0
+    - name: failover-budget
+      version: 1.0.0
+      values:
+        enabled: true
+        probeInterval: 5
+        fallThreshold: 3
+        ttl: 300
+        cachePropagation: 60
+        target: 60
