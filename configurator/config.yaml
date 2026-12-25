@@ -43,6 +43,27 @@ use_cases:
     example: kyverno.secure_ai
 
 infra:
+  - icon: "??"
+    title: FinOps / Cost Monitoring
+    subtitle: Track and allocate cloud costs across teams and workloads
+    example: opencost.ai_observability
+    infra:
+    - id: aws
+      clds:
+        - id: cost-aware-medium
+          cld: clds/cost-aware/aws-cld-cost-aware-medium.yaml
+    - id: azure
+      clds:
+        - id: cost-aware-medium
+          cld: clds/cost-aware/azure-cld-cost-aware-medium.yaml
+    - id: gcp
+      clds:
+        - id: cost-aware-medium
+          cld: clds/cost-aware/gcp-cld-cost-aware-medium.yaml
+    - id: openstack
+      clds:
+        - id: cost-aware-medium
+          cld: clds/cost-aware/openstack-cld-cost-aware-medium.yaml
   - title: AWS
     subtitle: EC2 or EKS managed clusters
     icon: "☁"
@@ -70,6 +91,11 @@ infra:
         subtitle: Big 10+ nodes cluster, enterprise scale
         icon: "◉"
         cld: clds/aws-cld-large.yaml
+      - id: cost-aware-medium
+        title: Cost-Aware Medium
+        subtitle: 3+ nodes with OpenCost, KEDA cost scaler, and failover budget
+        icon: "??"
+        cld: clds/cost-aware/aws-cld-cost-aware-medium.yaml
 
   - title: Azure
     subtitle: VMs or AKS managed clusters
@@ -96,6 +122,11 @@ infra:
         subtitle: Big 10+ nodes cluster, enterprise scale
         icon: "◉"
         cld: clds/azure-cld-large.yaml
+      - id: cost-aware-medium
+        title: Cost-Aware Medium
+        subtitle: 3+ nodes with OpenCost, KEDA cost scaler, and failover budget
+        icon: "??"
+        cld: clds/cost-aware/azure-cld-cost-aware-medium.yaml
 
   - title: GCP
     subtitle: GCE or GKE managed clusters
@@ -122,6 +153,11 @@ infra:
         subtitle: Big 10+ nodes cluster, enterprise scale
         icon: "◉"
         cld: clds/gcp-cld-large.yaml
+      - id: cost-aware-medium
+        title: Cost-Aware Medium
+        subtitle: 3+ nodes with OpenCost, KEDA cost scaler, and failover budget
+        icon: "??"
+        cld: clds/cost-aware/gcp-cld-cost-aware-medium.yaml
 
   - title: OpenStack
     subtitle: On-premises OpenStack infrastructure
@@ -147,3 +183,11 @@ infra:
         subtitle: Big 10+ nodes cluster, enterprise scale
         icon: "◉"
         cld: clds/openstack-cld-large.yaml
+      - id: cost-aware-medium
+        title: Cost-Aware Medium
+        subtitle: 3+ nodes with OpenCost, KEDA cost scaler, and failover budget
+        icon: "??"
+        cld: clds/cost-aware/openstack-cld-cost-aware-medium.yaml
+
+
+
