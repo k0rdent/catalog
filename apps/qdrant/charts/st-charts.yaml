@@ -15,3 +15,7 @@ st-charts:
   dep_name: qdrant
   version: 1.20.3
   repository: https://qdrant.github.io/qdrant-helm
+- name: qdrant
+  dep_name: qdrant
+  version: 1.21.0
+  repository: https://qdrant.github.io/qdrant-helm
