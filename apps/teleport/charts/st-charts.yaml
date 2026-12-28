@@ -15,3 +15,7 @@ st-charts:
   dep_name: teleport-cluster
   version: 19.0.3
   repository: https://charts.releases.teleport.dev
+- name: teleport-cluster
+  dep_name: teleport-cluster
+  version: 19.1.0
+  repository: https://charts.releases.teleport.dev
