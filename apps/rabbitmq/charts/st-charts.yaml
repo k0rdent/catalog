@@ -7,3 +7,7 @@ st-charts:
   dep_name: rabbitmq
   version: 0.21.35
   repository: oci://registry-1.docker.io/cloudpirates
+- name: rabbitmq
+  dep_name: rabbitmq
+  version: 0.22.0
+  repository: oci://registry-1.docker.io/cloudpirates
