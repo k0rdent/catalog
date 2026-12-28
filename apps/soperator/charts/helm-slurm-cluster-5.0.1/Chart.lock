@@ -1,0 +1,6 @@
+dependencies:
+- name: helm-slurm-cluster
+  repository: oci://cr.eu-north1.nebius.cloud/soperator
+  version: 5.0.1
+digest: sha256:848a9a56760cd353b04e74f002615a02f494484eace9e55a664ba3fdd2f334d9
+generated: "2026-12-28T08:02:56.124894553Z"

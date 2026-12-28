@@ -17,9 +17,9 @@ st-charts:
   repository: oci://cr.eu-north1.nebius.cloud/soperator
 - name: helm-soperator
   dep_name: helm-soperator
-  version: 5.0.0
+  version: 5.0.1
   repository: oci://cr.eu-north1.nebius.cloud/soperator
 - name: helm-slurm-cluster
   dep_name: helm-slurm-cluster
-  version: 5.0.0
+  version: 5.0.1
   repository: oci://cr.eu-north1.nebius.cloud/soperator
