@@ -165,6 +165,11 @@ jobs:
           app=${{ matrix.folder }}
           python3 ./scripts/chart_ctl.py check-updates "$app"
 
+      - name: Check example catalog dependencies
+        run: |
+          app=${{ matrix.folder }}
+          python3 ./scripts/chart_ctl.py check-deps "$app"
+
       - name: Install crane
         if: env.CHECK_IMAGES == 'true'
         run: |

@@ -298,3 +298,48 @@ def test_get_latest_chart_https_skips_prereleases(monkeypatch):
                         lambda ref, version=None: {"version": version, "appVersion": "x"})
     version, _ = chart_ctl.get_latest_chart("x", "https://example.com/charts", "1.1.0")
     assert version == "1.2.0"
+
+
+def _write(path, text):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text)
+
+
+def _catalog_tree(tmp_path, example_versions):
+    """App 'mesh' owns cni and uses base, owned by app 'core'."""
+    _write(tmp_path / "apps/core/charts/charts.yaml",
+           "charts:\n  base:\n  - version: 1.0.1\n  - version: 1.0.9\n")
+    _write(tmp_path / "apps/mesh/charts/charts.yaml", "charts:\n  cni:\n  - version: 1.0.9\n")
+    deps = "".join(f"  - name: {n}\n    version: {v}\n    repository: {chart_ctl.CATALOG_CHARTS_REPO}\n"
+                   for n, v in example_versions.items())
+    _write(tmp_path / "apps/mesh/example/Chart.yaml",
+           f"apiVersion: v2\nname: example\nversion: 1.0.0\ndependencies:\n{deps}")
+
+
+def test_sync_cross_app_deps_bumps_only_other_apps_charts(tmp_path, monkeypatch):
+    _catalog_tree(tmp_path, {"base": "1.0.1", "cni": "1.0.8"})
+    monkeypatch.chdir(tmp_path)
+
+    assert chart_ctl.sync_cross_app_deps("mesh") == [("base", "1.0.1", "1.0.9")]
+    chart = (tmp_path / "apps/mesh/example/Chart.yaml").read_text()
+    assert "version: 1.0.9" in chart and "version: 1.0.8" in chart  # own cni left to check-updates
+
+
+def test_sync_cross_app_deps_without_example(tmp_path, monkeypatch):
+    (tmp_path / "apps/solo").mkdir(parents=True)
+    monkeypatch.chdir(tmp_path)
+    assert chart_ctl.sync_cross_app_deps("solo") == []
+
+
+def test_check_deps_fails_on_version_no_app_provides(tmp_path, monkeypatch, capsys):
+    _catalog_tree(tmp_path, {"base": "1.0.6", "cni": "1.0.9"})
+    monkeypatch.chdir(tmp_path)
+    with pytest.raises(SystemExit):
+        chart_ctl.check_deps(_Args("mesh"))
+    assert "'base' 1.0.6" in capsys.readouterr().out
+
+
+def test_check_deps_passes_on_known_versions(tmp_path, monkeypatch):
+    _catalog_tree(tmp_path, {"base": "1.0.1", "cni": "1.0.9"})
+    monkeypatch.chdir(tmp_path)
+    chart_ctl.check_deps(_Args("mesh"))
