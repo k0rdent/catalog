@@ -1,0 +1,24 @@
+title: "KEDA Cost Scaler"
+tags:
+  - Autoscaling
+  - FinOps
+  - Observability
+summary: "KEDA external-metric scaler that scales Kubernetes workloads based on OpenCost/Prometheus cost metrics (USD/hour) instead of just request rate. When cost exceeds a threshold, scale out; when cost drops below activation threshold, scale to zero."
+logo: "./assets/keda-cost-scaler-logo.svg"
+created: "2026-12-24T00:00:00Z"
+github_repo: rahmankhanjohn/keda-cost-scaler
+description: |
+    KEDA Cost Scaler is an external metric scaler for Kubernetes Event-driven Autoscaling (KEDA)
+    that scales based on actual cloud cost metrics from OpenCost or Prometheus. It exposes cost
+    as a KEDA external metric so the Horizontal Pod Autoscaler can scale based on USD/hour cost
+    rather than just CPU, memory, or request rate.
+
+why_in_catalog: "Most autoscaling is based on request rate, CPU, or memory. But the real question ops teams ask is: 'What is this costing us per hour?' KEDA Cost Scaler answers that directly by exposing cost as a KEDA external metric. Essential for FinOps-driven autoscaling where cost is the primary scaling signal."
+support_link: https://github.com/rahmankhanjohn/keda-cost-scaler/issues
+doc_link: https://github.com/rahmankhanjohn/keda-cost-scaler#readme
+
+validated_amd64: 'y'
+validated_aws: 'y'
+validated_azure: 'y'
+validated_arm64: 'y'
+validated_local: 'y'

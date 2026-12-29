@@ -1,0 +1,24 @@
+title: "Failover Budget"
+tags:
+  - Networking
+  - Observability
+  - Reliability
+summary: "Calculates DNS/GSLB failover recovery budget: probe detection + remaining TTL + cache propagation = user-visible recovery time. Measures real cache hold times of resolvers to give ops teams the actual recovery time, not just the appliance's decision time."
+logo: "./assets/failover-budget-logo.svg"
+created: "2026-12-24T00:00:00Z"
+github_repo: rahmankhanjohn/failover-budget
+description: |
+    Failover Budget is a tool that calculates what DNS/GSLB failover recovery actually costs in user-visible seconds.
+    It measures probe detection time (probe interval × fail threshold), remaining TTL (worst case failure right after
+    a resolver cached), and cache propagation (resolver and client caches beyond TTL expiry). Includes a minimal DNS
+    client over UDP with no dependencies to measure real cache hold times of resolvers.
+
+why_in_catalog: "Most teams only measure the appliance's decision time during failover. Users experience probe detection + remaining TTL + cache propagation. Failover Budget measures all three, giving teams their real recovery time before an incident happens. Critical for SRE teams managing DNS-based failover and GSLB configurations."
+support_link: https://github.com/rahmankhanjohn/failover-budget/issues
+doc_link: https://github.com/rahmankhanjohn/failover-budget#readme
+
+validated_amd64: 'y'
+validated_aws: 'y'
+validated_azure: 'y'
+validated_arm64: 'y'
+validated_local: 'y'

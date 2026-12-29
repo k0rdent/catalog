@@ -1,0 +1,24 @@
+title: "Cloud Cost Comparison"
+tags:
+  - FinOps
+  - Cost Management
+  - Analytics
+summary: "36-month cloud cost comparison tool that models shared infrastructure costs across AWS, GCP, and Azure with volume discounts, cash-flow phasing, and sensitivity analysis. Built from real FinOps experience at Pico Public Cloud."
+logo: "./assets/cloud-cost-comparison-logo.svg"
+created: "2026-12-24T00:00:00Z"
+github_repo: rahmankhanjohn/cloud-cost-comparison
+description: |
+    Cloud Cost Comparison is a Go-based tool that calculates 36-month cloud infrastructure costs
+    across multiple providers. It models hourly rates, monthly fees, data transfer, storage costs,
+    and volume discount tiers to give FinOps teams a defensible cost comparison for board-level
+    decisions.
+
+why_in_catalog: "Cloud cost tools typically show list prices without volume discounts or multi-year modeling. Cloud Cost Comparison fills the gap with 36-month total cost modeling, per-month cash flow, volume discount tiers, and savings analysis vs cheapest provider. Essential for FinOps teams presenting cost decisions to leadership."
+support_link: https://github.com/rahmankhanjohn/cloud-cost-comparison/issues
+doc_link: https://github.com/rahmankhanjohn/cloud-cost-comparison#readme
+
+validated_amd64: 'y'
+validated_aws: 'y'
+validated_azure: 'y'
+validated_arm64: 'y'
+validated_local: 'y'
