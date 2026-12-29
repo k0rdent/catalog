@@ -123,6 +123,70 @@ def update_example_chart(args, updates_dict: dict) -> bool:
         utils.write_example_chart(args.app, chart_data)
 
 
+CATALOG_CHARTS_REPO = "oci://ghcr.io/k0rdent/catalog/charts"
+
+
+def catalog_chart_versions(apps_dir: str = "apps") -> dict:
+    """Map each catalog chart name to {version: owning app} across all apps' charts.yaml."""
+    versions = {}
+    for app in sorted(os.listdir(apps_dir)):
+        charts_file = f"{apps_dir}/{app}/charts/charts.yaml"
+        for name, version in read_known_app_versions(charts_file):
+            versions.setdefault(name, {})[version] = app
+    return versions
+
+
+def latest_version(versions) -> str:
+    return max(versions, key=lambda v: _semver_parts(v) or (0, 0, 0))
+
+
+def example_catalog_deps(app: str, example_folder: str = 'example') -> tuple:
+    """Return (chart data, its deps served from the catalog registry); (None, []) without an example."""
+    if not os.path.exists(f"apps/{app}/{example_folder}/Chart.yaml"):
+        return None, []
+    chart_data = utils.get_example_chart(app, example_folder)
+    deps = [d for d in chart_data.get('dependencies') or [] if d.get('repository') == CATALOG_CHARTS_REPO]
+    return chart_data, deps
+
+
+def sync_cross_app_deps(app: str) -> list:
+    """Bump example deps owned by other apps to their latest catalog version; return the bumps."""
+    chart_data, deps = example_catalog_deps(app)
+    if not deps:
+        return []
+    own = {name for name, _ in read_known_app_versions(f"apps/{app}/charts/charts.yaml")}
+    catalog = catalog_chart_versions()
+    bumps = []
+    for dep in deps:
+        if dep['name'] in own or dep['name'] not in catalog:
+            continue
+        latest = latest_version(catalog[dep['name']])
+        if str(dep['version']) != latest:
+            print(f"::warning::Cross-app dependency '{dep['name']}': {dep['version']} -> {latest}")
+            bumps.append((dep['name'], str(dep['version']), latest))
+            dep['version'] = latest
+    if bumps:
+        utils.write_example_chart(app, chart_data)
+    return bumps
+
+
+def check_deps(args):
+    """Fail when an example pins a catalog chart version no app provides anymore."""
+    catalog = catalog_chart_versions()
+    stale = []
+    # Only 'example' is kept current by check-updates; other example_* folders are pinned by hand.
+    _, deps = example_catalog_deps(args.app)
+    for dep in deps:
+        if str(dep['version']) not in catalog.get(dep['name'], {}):
+            stale.append(dep)
+            known = sorted(catalog.get(dep['name'], {}), key=lambda v: _semver_parts(v) or (0, 0, 0))
+            print(f"::error::apps/{args.app}/example/Chart.yaml: '{dep['name']}' {dep['version']} "
+                  f"is not in any apps/*/charts/charts.yaml (known: {', '.join(known) or 'none'})")
+    if stale:
+        sys.exit(1)
+    print("Example catalog dependencies are up to date.")
+
+
 def try_ignore_prefix_v(up_to_date_chart: dict, prev_version: str):
     if prev_version.startswith('v'):
         return
@@ -385,6 +449,9 @@ def check_updates(args: str):
             updates_dict[item['name']] = item
             bumps.append((chart, data['version'], latest_version))
     update_charts_cfg(args, updates_list, cfg)
+    # Deps owned by other apps are never bumped by their own app's update.
+    if args.update_example:
+        bumps += sync_cross_app_deps(args.app)
     # Composed once here; the auto-update workflow uses it for both the commit
     # message and the PR title.
     print(f"UPDATE_TITLE={format_update_title(args.app, bumps)}")
@@ -535,6 +602,10 @@ if __name__ == '__main__':
     check_upd.add_argument("--rewrite-charts", "-r", action="store_true", default=True,
                         help="Rewrite existing 'charts.yaml' config")
     check_upd.set_defaults(func=check_updates)
+
+    check_deps_parser = subparsers.add_parser("check-deps", help="Check example catalog deps exist in apps' charts.yaml")
+    check_deps_parser.add_argument("app")
+    check_deps_parser.set_defaults(func=check_deps)
 
     check_images_parser = subparsers.add_parser("check-images", help="Generate charts from config")
     check_images_parser.add_argument("app")
