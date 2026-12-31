@@ -4,7 +4,7 @@ type: application
 version: 0.1.0
 dependencies:
   - name: grafana-operator
-    version: v5.20.0
+    version: 5.26.0
     repository: oci://ghcr.io/k0rdent/catalog/charts
   - name: finops-agent-kof
     version: 0.1.3
