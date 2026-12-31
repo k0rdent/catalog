@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Download latest scan report artifacts from GitHub Actions.
 
-Finds the most recent successful run of helm-app-scan.yml and downloads
+Finds the most recent successful run of scan-apps.yml and downloads
 all scan-report-* artifacts into scan-reports/{app}/.
 
 Requires:
@@ -26,9 +26,9 @@ def run(cmd: list[str]) -> subprocess.CompletedProcess:
 
 
 def get_latest_scan_run(repo: str) -> dict | None:
-    """Find the latest successful run of helm-app-scan.yml. Returns {id, created_at} or None."""
+    """Find the latest successful run of scan-apps.yml. Returns {id, created_at} or None."""
     res = run(["gh", "api",
-               f"repos/{repo}/actions/workflows/helm-app-scan.yml/runs?status=success&per_page=1",
+               f"repos/{repo}/actions/workflows/scan-apps.yml/runs?status=success&per_page=1",
                "--jq", '.workflow_runs[0] | {id: .id, created_at: .created_at}'])
     if res.returncode != 0 or not res.stdout.strip():
         return None
@@ -42,6 +42,7 @@ def list_scan_artifacts(repo: str, run_id: str) -> list[dict]:
     """List all scan-report-* artifacts from a workflow run."""
     res = run(["gh", "api",
                f"repos/{repo}/actions/runs/{run_id}/artifacts?per_page=100",
+               "--paginate",
                "--jq", '.artifacts[] | select(.name | startswith("scan-report-")) | {"name": .name, "id": .id}'])
     if res.returncode != 0 or not res.stdout.strip():
         return []
