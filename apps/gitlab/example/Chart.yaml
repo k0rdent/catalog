@@ -4,10 +4,10 @@ type: application
 version: 1.0.0
 dependencies:
   - name: postgresql
-    version: 18.3.0
+    version: 18.12.34
     repository: oci://ghcr.io/k0rdent/catalog/charts
   - name: redis
-    version: 0.2.0
+    version: 0.42.11
     repository: oci://ghcr.io/k0rdent/catalog/charts
     mcs_dep_index: 0
   # chained through redis so both password secrets exist before GitLab pods mount them
