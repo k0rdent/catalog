@@ -37,5 +37,5 @@ st-charts:
   repository: https://open-telemetry.github.io/opentelemetry-helm-charts
 - name: opentelemetry-collector
   dep_name: opentelemetry-collector
-  version: 0.185.0
+  version: 0.185.1
   repository: https://open-telemetry.github.io/opentelemetry-helm-charts
