@@ -35,3 +35,7 @@ st-charts:
   dep_name: jenkins
   version: 5.16.3
   repository: https://charts.jenkins.io
+- name: jenkins
+  dep_name: jenkins
+  version: 5.19.0
+  repository: https://charts.jenkins.io
