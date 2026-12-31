@@ -1,0 +1,6 @@
+dependencies:
+- name: kagent
+  repository: oci://ghcr.io/kagent-dev/kagent/helm
+  version: 0.10.8
+digest: sha256:02c8faa3fda565ec988936ef40e461a0e492408baa93303c97f090738ae9f5d8
+generated: "2026-12-31T07:56:10.951155695Z"

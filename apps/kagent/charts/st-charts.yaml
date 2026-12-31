@@ -12,9 +12,9 @@ st-charts:
   repository: oci://ghcr.io/kagent-dev/kagent/helm
 - name: kagent
   dep_name: kagent
-  version: 0.10.7
+  version: 0.10.8
   repository: oci://ghcr.io/kagent-dev/kagent/helm
 - name: kagent-crds
   dep_name: kagent-crds
-  version: 0.10.7
+  version: 0.10.8
   repository: oci://ghcr.io/kagent-dev/kagent/helm
