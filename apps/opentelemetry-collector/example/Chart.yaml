@@ -4,8 +4,8 @@ type: application
 version: 1.0.0
 dependencies:
   - name: opentelemetry-collector
-    version: 0.185.0
+    version: 0.185.1
     repository: oci://ghcr.io/k0rdent/catalog/charts
   - name: opentelemetry-operator
-    version: 0.105.1
+    version: 0.132.0
     repository: oci://ghcr.io/k0rdent/catalog/charts
