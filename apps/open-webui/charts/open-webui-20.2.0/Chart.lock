@@ -1,0 +1,6 @@
+dependencies:
+- name: open-webui
+  repository: https://helm.openwebui.com/
+  version: 20.2.0
+digest: sha256:39ad36cbe3dcbba3a7753dddf4a1e8e3379d6f75e6be88c5a551d63a8465d038
+generated: "2026-12-31T07:59:22.365211608Z"
