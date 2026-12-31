@@ -20,3 +20,5 @@ charts:
     appVersion: v3.6.2
   - version: 10.20.14
     appVersion: v3.6.7
+  - version: 10.21.2
+    appVersion: v3.6.7
